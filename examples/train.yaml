@@ -1,0 +1,23 @@
+# Requires the separately prepared GPU environment described in README.md.
+mode: sync
+run_dir: runs/math-training
+benchmark: livemathematicianbench
+model:
+  base_url: http://127.0.0.1:30000/v1
+  context_window: 32768
+  enable_thinking: false
+protocol:
+  epochs: 1
+  train_batch_size: 8
+  student_batch_size: 8
+  student_replicates: 8
+  student_seed: 42
+  selection_size: 8
+  checkpoint_interval: 10
+evaluation:
+  size: 8
+training:
+  cuda_devices: [0, 1]
+  tensor_parallel_size: 2
+  rollout_num_gpus_per_engine: 2
+  rollout_engine_urls: [http://127.0.0.1:30000]

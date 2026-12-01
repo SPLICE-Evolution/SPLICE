@@ -1,0 +1,56 @@
+{
+  "benchmark": "LiveCodeBench code_generation_lite v5+v6",
+  "counts": {
+    "test": 240,
+    "train": 68,
+    "val": 34
+  },
+  "manifest_type": "contest_partition",
+  "notes": [
+    "The fine-grained v5 and v6 increments are combined before splitting.",
+    "No contest crosses train, validation, and test.",
+    "Each split contains tasks from both v5 and v6; source subset is metadata only.",
+    "The split is balanced for source subset, platform, and difficulty."
+  ],
+  "source_files": {
+    "v5": "test5.jsonl",
+    "v6": "test6.jsonl"
+  },
+  "source_repository": "livecodebench/code_generation_lite",
+  "source_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "source_sha256": {
+    "v5": "7f77571c2a6df0c2a72a3277650309f67e01e0008e18117e624633df53f81214",
+    "v6": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5"
+  },
+  "split_seed": 33127,
+  "split_strategy": "contest-disjoint stratified 20/10/70",
+  "train_contests": [
+    {"contest_id": "abc378", "platform": "atcoder"},
+    {"contest_id": "abc380", "platform": "atcoder"},
+    {"contest_id": "abc381", "platform": "atcoder"},
+    {"contest_id": "abc386", "platform": "atcoder"},
+    {"contest_id": "abc387", "platform": "atcoder"},
+    {"contest_id": "abc397", "platform": "atcoder"},
+    {"contest_id": "arc187", "platform": "atcoder"},
+    {"contest_id": "arc190", "platform": "atcoder"},
+    {"contest_id": "arc196", "platform": "atcoder"},
+    {"contest_id": "biweekly-contest-151", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-428", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-431", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-432", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-437", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-439", "platform": "leetcode"}
+  ],
+  "val_contests": [
+    {"contest_id": "abc383", "platform": "atcoder"},
+    {"contest_id": "abc390", "platform": "atcoder"},
+    {"contest_id": "arc184", "platform": "atcoder"},
+    {"contest_id": "arc191", "platform": "atcoder"},
+    {"contest_id": "arc192", "platform": "atcoder"},
+    {"contest_id": "biweekly-contest-142", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-419", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-426", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-429", "platform": "leetcode"},
+    {"contest_id": "weekly-contest-443", "platform": "leetcode"}
+  ]
+}

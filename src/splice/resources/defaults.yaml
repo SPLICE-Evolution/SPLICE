@@ -1,0 +1,40 @@
+mode: evolve
+run_dir: runs/example
+benchmark: livemathematicianbench
+model:
+  model_id: ${OPENAI_MODEL}
+  base_url: ${OPENAI_BASE_URL:-http://127.0.0.1:8000/v1}
+  api_key: ${OPENAI_API_KEY:-EMPTY}
+  max_output_tokens: 16384
+  context_window: 131072
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+optimizer_model:
+  model_id: ${OPTIMIZER_MODEL}
+  base_url: ${OPTIMIZER_BASE_URL:-http://127.0.0.1:8001/v1}
+  api_key: ${OPTIMIZER_API_KEY:-EMPTY}
+  max_output_tokens: 12000
+  context_window: 131072
+  temperature: 1.0
+method: {}
+protocol:
+  steps: 3
+  train_batch_size: 4
+  selection_size: 4
+  max_concurrency: 4
+  branches: 3
+  feedback_top_k: 2
+  train_seed: 42
+  selection_seed: 43
+evaluation:
+  size: 4
+  seed: 44
+  replicates: 1
+serving:
+  max_running_requests: 8
+training: null
+tracking:
+  mode: disabled
+  project: splice
+debug_requests: false

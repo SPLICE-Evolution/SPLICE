@@ -1,0 +1,10 @@
+evolution:
+  workers: 4
+  branch_max_chars: 6000
+  knowledge_max_chars: 6000
+  max_output_tokens: 12000
+  max_strategy_chars: null  # Optional character limit for revised analysis prompts.
+editor:
+  max_turns: 16
+distiller:
+  contract_retries: 2

@@ -1,0 +1,9 @@
+mode: evolve
+run_dir: runs/math-evolution
+benchmark: livemathematicianbench
+protocol:
+  steps: 3
+  train_batch_size: 8
+  selection_size: 8
+evaluation:
+  size: 8

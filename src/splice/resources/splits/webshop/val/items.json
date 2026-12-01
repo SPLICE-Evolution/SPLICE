@@ -1,0 +1,602 @@
+[
+  {
+    "id": "1002",
+    "session_id": "1002",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1005",
+    "session_id": "1005",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1009",
+    "session_id": "1009",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1021",
+    "session_id": "1021",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1025",
+    "session_id": "1025",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1033",
+    "session_id": "1033",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1037",
+    "session_id": "1037",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1047",
+    "session_id": "1047",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1050",
+    "session_id": "1050",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1064",
+    "session_id": "1064",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1068",
+    "session_id": "1068",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1098",
+    "session_id": "1098",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1101",
+    "session_id": "1101",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1115",
+    "session_id": "1115",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1139",
+    "session_id": "1139",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1148",
+    "session_id": "1148",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1183",
+    "session_id": "1183",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1185",
+    "session_id": "1185",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1199",
+    "session_id": "1199",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1204",
+    "session_id": "1204",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1209",
+    "session_id": "1209",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1240",
+    "session_id": "1240",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1259",
+    "session_id": "1259",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1263",
+    "session_id": "1263",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1274",
+    "session_id": "1274",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1281",
+    "session_id": "1281",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1285",
+    "session_id": "1285",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1289",
+    "session_id": "1289",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1302",
+    "session_id": "1302",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1324",
+    "session_id": "1324",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1329",
+    "session_id": "1329",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1340",
+    "session_id": "1340",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1343",
+    "session_id": "1343",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1349",
+    "session_id": "1349",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1351",
+    "session_id": "1351",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1359",
+    "session_id": "1359",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1398",
+    "session_id": "1398",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1408",
+    "session_id": "1408",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1413",
+    "session_id": "1413",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1415",
+    "session_id": "1415",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1417",
+    "session_id": "1417",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1430",
+    "session_id": "1430",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1432",
+    "session_id": "1432",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1440",
+    "session_id": "1440",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1450",
+    "session_id": "1450",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1482",
+    "session_id": "1482",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1484",
+    "session_id": "1484",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "1491",
+    "session_id": "1491",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "510",
+    "session_id": "510",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "512",
+    "session_id": "512",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "530",
+    "session_id": "530",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "533",
+    "session_id": "533",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "544",
+    "session_id": "544",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "554",
+    "session_id": "554",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "564",
+    "session_id": "564",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "575",
+    "session_id": "575",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "576",
+    "session_id": "576",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "582",
+    "session_id": "582",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "596",
+    "session_id": "596",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "599",
+    "session_id": "599",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "600",
+    "session_id": "600",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "608",
+    "session_id": "608",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "617",
+    "session_id": "617",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "637",
+    "session_id": "637",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "654",
+    "session_id": "654",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "656",
+    "session_id": "656",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "667",
+    "session_id": "667",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "672",
+    "session_id": "672",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "674",
+    "session_id": "674",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "679",
+    "session_id": "679",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "696",
+    "session_id": "696",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "714",
+    "session_id": "714",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "725",
+    "session_id": "725",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "736",
+    "session_id": "736",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "749",
+    "session_id": "749",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "766",
+    "session_id": "766",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "773",
+    "session_id": "773",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "797",
+    "session_id": "797",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "799",
+    "session_id": "799",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "800",
+    "session_id": "800",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "807",
+    "session_id": "807",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "828",
+    "session_id": "828",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "829",
+    "session_id": "829",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "846",
+    "session_id": "846",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "853",
+    "session_id": "853",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "866",
+    "session_id": "866",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "870",
+    "session_id": "870",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "873",
+    "session_id": "873",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "875",
+    "session_id": "875",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "877",
+    "session_id": "877",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "878",
+    "session_id": "878",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "903",
+    "session_id": "903",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "908",
+    "session_id": "908",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "928",
+    "session_id": "928",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "954",
+    "session_id": "954",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "955",
+    "session_id": "955",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "962",
+    "session_id": "962",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "965",
+    "session_id": "965",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "974",
+    "session_id": "974",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  },
+  {
+    "id": "984",
+    "session_id": "984",
+    "source_split": "official_dev",
+    "task_type": "shopping"
+  }
+]

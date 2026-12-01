@@ -1,0 +1,27 @@
+{
+  "benchmark": "WebShop",
+  "counts": {
+    "test": 500,
+    "train": 1000,
+    "val": 100
+  },
+  "manifest_type": "session_split",
+  "notes": [
+    "The official 1K-product synthetic-goal environment is used.",
+    "Train is a fixed 1,000-session sample from its training pool.",
+    "Validation is a fixed 100-session sample from official dev.",
+    "Test uses all 500 official held-out test sessions.",
+    "The other 900 official dev sessions are intentionally unused.",
+    "The other 4,410 official 1K training sessions are unused."
+  ],
+  "official_pool_counts": {
+    "dev": 1000,
+    "test": 500,
+    "train": 5410
+  },
+  "seed": 20260831,
+  "source_repository": "princeton-nlp/WebShop",
+  "split_strategy": "official 1K synthetic goals with fixed train-1000/dev-100/full-test",
+  "unused_official_dev_count": 900,
+  "unused_official_train_count": 4410
+}

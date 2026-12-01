@@ -1,0 +1,27 @@
+# Start the task server with --context-length 65536.
+mode: sync
+run_dir: runs/code-training
+benchmark:
+  name: livecodebench
+  max_completion_tokens: 32768
+model:
+  base_url: http://127.0.0.1:30000/v1
+  context_window: 65536
+  max_output_tokens: 32768
+  enable_thinking: false
+protocol:
+  epochs: 1
+  train_batch_size: 8
+  student_batch_size: 8
+  student_replicates: 8
+  student_seed: 42
+  selection_size: 8
+  checkpoint_interval: 10
+evaluation:
+  size: 8
+training:
+  cuda_devices: [0, 1]
+  tensor_parallel_size: 2
+  rollout_num_gpus_per_engine: 2
+  rollout_engine_urls: [http://127.0.0.1:30000]
+  max_sequence_length: 65536

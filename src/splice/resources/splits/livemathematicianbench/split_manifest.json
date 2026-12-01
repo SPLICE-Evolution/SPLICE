@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "selection": 43,
+    "test": 302,
+    "train": 86
+  },
+  "manifest_type": "seeded_month_stratified_partition",
+  "month_split_counts": {
+    "202603": {
+      "selection": 11,
+      "test": 79,
+      "train": 22
+    },
+    "202604": {
+      "selection": 11,
+      "test": 75,
+      "train": 22
+    },
+    "202605": {
+      "selection": 9,
+      "test": 67,
+      "train": 19
+    },
+    "202606": {
+      "selection": 12,
+      "test": 81,
+      "train": 23
+    }
+  },
+  "option_shuffle_seed": 20260227,
+  "source_counts": {
+    "202603": 112,
+    "202604": 108,
+    "202605": 95,
+    "202606": 116
+  },
+  "source_revision": "6f53c5ff7227633ea954b2847cd590314d582047",
+  "source_sha256": {
+    "202603": "b6aa0adc098ef385e886e30398274b1caff607b2452d2e355dafec684a5e5693",
+    "202604": "fa71f353fced4d5b89ac8e41ae9738380c5fe4ce250007e312b3a32d734b93c7",
+    "202605": "35f23e5cde952dc8d5e1637b7aebf84391323777ecbf1ae7c941bba6d39a1cf1",
+    "202606": "1496487794684083546590549aea55f85298fefd55b7bb8a473808f4fee8b5f8"
+  },
+  "split_ratios": {
+    "selection": 1,
+    "test": 7,
+    "train": 2
+  },
+  "split_seed": 20260904,
+  "split_strategy": "fixed SHA256 ranking within each source month, with exact per-month counts"
+}

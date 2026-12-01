@@ -1,0 +1,20 @@
+kind: benchmark
+name: spreadsheetbench
+display_name: SpreadsheetBench
+split_root: data/spreadsheetbench/splits
+data_root: data/spreadsheetbench/data
+split_manifest: splits/spreadsheetbench
+split_counts:
+  train: 80
+  selection: 40
+  test: 280
+task_count: 400
+max_turns: 5
+max_completion_tokens: 4096
+execution_timeout_seconds: 120
+execution:
+  runtime: docker
+  image: splice-execution:local
+  memory_mb: 2048
+  cpus: 1.0
+  pids_limit: 128

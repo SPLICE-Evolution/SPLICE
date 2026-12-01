@@ -1,0 +1,27 @@
+mode: evolve
+run_dir: runs/quickstart
+benchmark:
+  name: livemathematicianbench
+  data_root: data/quickstart/dataset
+  split_root: data/quickstart/splits
+  max_completion_tokens: 512
+model:
+  max_output_tokens: 512
+  context_window: 32768
+optimizer_model:
+  max_output_tokens: 4096
+  context_window: 32768
+method:
+  evolution:
+    max_output_tokens: 4096
+  editor:
+    max_turns: 6
+protocol:
+  steps: 1
+  train_batch_size: 3
+  selection_size: 3
+  max_concurrency: 2
+  branches: 3
+  feedback_top_k: 2
+evaluation:
+  size: 3

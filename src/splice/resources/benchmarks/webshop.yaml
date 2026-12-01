@@ -1,0 +1,20 @@
+kind: benchmark
+name: webshop
+display_name: WebShop
+split_root: data/webshop/splits
+data_root: data/webshop/dataset
+split_manifest: splits/webshop
+split_counts:
+  train: 1000
+  selection: 100
+  test: 500
+task_count: 1600
+official_task_count: 6910
+unused_official_train_count: 4410
+unused_official_dev_count: 900
+human_goals: false
+catalog_seed: 233
+num_products: null
+history_turns: 2
+max_steps: 15
+max_output_tokens_per_action: 512

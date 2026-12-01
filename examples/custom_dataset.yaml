@@ -1,0 +1,24 @@
+# Reuse an existing task schema/executor with your own dataset label and files.
+# This example accepts the same multiple-choice schema as examples/quickstart.
+mode: evolve
+run_dir: runs/custom-math
+benchmark:
+  name: custom-math
+  adapter: livemathematicianbench
+  split_root: data/custom-math/splits
+  data_root: data/custom-math/dataset
+  max_completion_tokens: 16384
+
+# For a new task interface, install your own module in the SPLICE environment:
+#   adapter: my_package.benchmarks:MyBenchmark
+#   executor_factory: my_package.executors:make_executor
+# MyBenchmark subclasses Benchmark (or JsonSplitBenchmark) and accepts keyword
+# arguments split_root, data_root, executor. The factory receives keyword
+# arguments config, inference, run_root and returns an EpisodeExecutor.
+# A custom Benchmark may also implement execution itself without a factory.
+# Its rollout/evidence methods must use load_tasks so frozen inputs are honored.
+# Adapter/executor code owns raw-data parsing and execution/scoring semantics;
+# configuring a module imports it locally and does not download plugin code.
+# Executors return EpisodeResult with the actor input_contract and prompts in
+# agent_context. External adapters project public execution_feedback; TRAIN
+# references belong in protected_target_diff, never ordinary public feedback.

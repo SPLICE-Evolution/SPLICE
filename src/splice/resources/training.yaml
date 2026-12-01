@@ -1,0 +1,28 @@
+# Install the supported Slime environment first; paths belong to the operator.
+python: ${SPLICE_TRAIN_PYTHON:-python3}
+model_path: ${SPLICE_TRAIN_MODEL_PATH}
+tokenizer_revision: ${SPLICE_TOKENIZER_REVISION}
+trust_remote_code: false  # Set true for trusted local custom tokenizer code.
+source_version: ${SPLICE_SOURCE_VERSION}
+checkpoint_root: ${SPLICE_CHECKPOINT_ROOT}
+cuda_devices: [0, 1]
+tensor_parallel_size: 2
+context_parallel_size: 1
+rollout_num_gpus_per_engine: 2
+colocate: false
+resident_rollout: true
+trainer_scoring: true
+rollout_engine_urls: [http://127.0.0.1:30000]
+learning_rate: 0.000001
+kl_loss_coef: 0.001
+rl_minibatch_size: 64
+clip_ratio: 0.2
+advantage_centering: condition
+max_sequence_length: 32768
+max_tokens_per_gpu: 16384
+log_probs_chunk_size: -1
+timeout_seconds: 7200
+rollout_sampling:
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20

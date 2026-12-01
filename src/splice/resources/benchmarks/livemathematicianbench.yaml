@@ -1,0 +1,21 @@
+kind: benchmark
+name: livemathematicianbench
+display_name: LiveMathematicianBench v7 (202603-202606)
+split_root: data/livemathematicianbench/splits
+data_root: data/livemathematicianbench/dataset
+split_manifest: splits/livemathematicianbench
+split_counts:
+  train: 86
+  selection: 43
+  test: 302
+task_count: 431
+source_months:
+- '202603'
+- '202604'
+- '202605'
+- '202606'
+split_strategy: fixed seeded month-stratified 2:1:7 partition
+evaluation_mode: selection_without_proof_sketch
+option_shuffle_seed: 20260227
+answer_format: \boxed{A-E}
+max_completion_tokens: 16384

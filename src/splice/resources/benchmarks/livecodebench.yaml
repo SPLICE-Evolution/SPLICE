@@ -1,0 +1,25 @@
+kind: benchmark
+name: livecodebench
+display_name: LiveCodeBench v5+v6
+split_root: data/livecodebench/splits
+data_root: data/livecodebench/dataset
+split_manifest: splits/livecodebench
+split_counts:
+  train: 68
+  selection: 34
+  test: 240
+task_count: 342
+source_subsets:
+- v5
+- v6
+split_strategy: contest-disjoint 20/10/70
+official_evaluator_root: external/livecodebench
+max_completion_tokens: 32768
+test_timeout_seconds: 6
+evaluator_timeout_seconds: 900
+execution:
+  runtime: docker
+  image: splice-execution:local
+  memory_mb: 2048
+  cpus: 1.0
+  pids_limit: 128
